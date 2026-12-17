@@ -176,8 +176,8 @@
   <div id="audio" aria-label="Reproductor de música">
     <div class="encabezado-musica">
     <div class="pista-info">
-      <strong id="nombrePista">Nuestra canción</strong>
-      <span id="artistaPista">Oscar Tu amor</span>
+      <strong id="nombrePista">Carla Morrison-Amor Amor (Tributo a José José)</strong>
+      <span id="artistaPista"></span>
     </div>
     <button id="ocultarMusica" class="ocultar-musica" type="button" aria-label="Ocultar reproductor">Ocultar ✕</button>
     </div>
@@ -202,7 +202,7 @@
     <button id="cerrarVideo" aria-label="Cerrar">✕</button>
     <video id="vid" playsinline controls preload="metadata"></video>
   </div>
-  <audio id="musica" src="cancion.mp3" preload="none"></audio>
+  <audio id="musica" src="Carla-Morrison-Amor-Amor.mp3" preload="none"></audio>
 
   <!-- Pantalla de entrada: se dibuja una sola vez, al instante -->
   <script>
@@ -822,11 +822,6 @@
     var duracionPista = document.getElementById('duracionPista');
     var sonando = false, reanudarMusica = false, volAnterior = 0.7;
     var listaMusica = [
-      { archivo: 'lobos-de-la-misma-camada.mp3', titulo: 'Nuestra canción', artista: 'Oscar Tu amor' },
-      { archivo: 'cancion.mp3', titulo: 'Te Amo, Te Amo', artista: 'Felipe Peláez' },
-      { archivo: 'UNIVERSO.mp3', titulo: 'Universo', artista: 'Oscar Tu amor' },
-      { archivo: 'Te-quiero-asi.mp3', titulo: 'Te Quiero Asi', artista: 'Los Parras' },
-      { archivo: 'Chino-nacho-niña-bonita.mp3', titulo: 'Niña Bonita', artista: 'Chino y Nacho' },
       { archivo: 'Carla-Morrison-Amor-Amor.mp3', titulo: 'Carla Morrison-Amor Amor (Tributo a José José)', artista: '' },
       { archivo: 'Micro-TDH-Cafune.mp3', titulo: 'Micro TDH - Cafuné (Vídeo Oficial)', artista: '' },
       { archivo: 'Sam-Smith-Fire-On-Fire.mp3', titulo: 'Sam Smith - Fire On Fire (From Watership Down)', artista: '' }
